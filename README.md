@@ -70,8 +70,8 @@ selon les versions des bibliothèques. Elles ne constituent ni une garantie de p
 ├── data/
 │   └── breast_cancer_wdbc.csv
 ├── notebooks/
-│   ├── 01_pytorch.ipynb
-│   └── 02_keras.ipynb
+│   ├── Pytorch_breast_cancer.ipynb
+│   └── Keras_breast_cancer.ipynb
 ├── figures/
 ├── report/
 │   └── compte_rendu.pdf
