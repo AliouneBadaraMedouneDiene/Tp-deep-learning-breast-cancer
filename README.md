@@ -70,8 +70,8 @@ selon les versions des bibliothèques. Elles ne constituent ni une garantie de p
 ├── data/
 │   └── breast_cancer_wdbc.csv
 ├── notebooks/
-│   ├── Pytorch_breast_cancer.ipynb
-│   └── Keras_breast_cancer.ipynb
+│   ├── 01_pytorch.ipynb
+│   └── 02_keras.ipynb
 ├── figures/
 ├── report/
 │   └── compte_rendu.pdf
@@ -90,6 +90,8 @@ selon les versions des bibliothèques. Elles ne constituent ni une garantie de p
 ### En local
 
 ```bash
+git clone https://github.com/AliouneBadaraMedouneDiene/Tp-deep-learning-breast-cancer.git
+cd Tp-deep-learning-breast-cancer
 python -m venv .venv
 source .venv/bin/activate        # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
